@@ -1,0 +1,1 @@
+{"name":"get_loaded_modules","description":"ModuleScripts already required by any thread. Uses getloadedmodules().","parameters":{"properties":{},"type":"object"}}

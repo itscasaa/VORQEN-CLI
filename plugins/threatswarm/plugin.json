@@ -1,0 +1,17 @@
+﻿{
+  "name": "threatswarm",
+  "displayName": "ThreatSwarm",
+  "version": "1.0.0",
+  "description": "Scope-enforced offensive security workspace: 27 specialist agents as skills, evidence logging, findings sync, and scope-gated command execution for pentest kill-chain work (recon -> exploit -> post-ex -> DFIR -> report).",
+  "category": "Security",
+  "keywords": ["pentest", "red-team", "recon", "exploitation", "dfir", "mitre-attack", "scope-enforcement"],
+  "author": { "name": "mukul975", "url": "https://github.com/mukul975" },
+  "homepage": "https://github.com/mukul975/ThreatSwarm",
+  "repository": "https://github.com/mukul975/ThreatSwarm",
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Engage target 10.0.0.5: verify scope, then run recon",
+    "Triage this CVE and decide whether to patch it",
+    "Hunt for C2 beaconing in these logs"
+  ]
+}

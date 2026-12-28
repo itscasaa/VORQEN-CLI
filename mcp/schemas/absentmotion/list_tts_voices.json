@@ -1,0 +1,1 @@
+{"name":"list_tts_voices","description":"List installed Windows Text-to-Speech (SAPI) voices available for generate_tts_voiceover.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

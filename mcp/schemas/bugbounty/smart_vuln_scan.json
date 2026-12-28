@@ -1,0 +1,1 @@
+{"name":"smart_vuln_scan","description":"Executes an Intelligent Vulnerability Scan.\nDetects WAF presence and adapts scanning strategy (Evasive vs Aggressive).","parameters":{"additionalProperties":false,"properties":{"target":{"description":"Target URL or Domain","type":"string"}},"required":["target"],"type":"object"}}

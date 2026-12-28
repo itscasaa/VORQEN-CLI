@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# BBOT launcher for Windows (Git Bash).
+#
+# Why this wrapper exists:
+#   * blasthttp (Rust) needs OpenSSL's legacy provider, which is not installed
+#     under the path baked into the wheel. OPENSSL_MODULES points at the real one.
+#   * blasthttp inherits no CA store on Windows -> verify_certs=True fails with
+#     "client error (Connect)". SSL_CERT_FILE points at certifi's bundle.
+#   * ansible-galaxy aborts without a UTF-8 locale; PYTHONUTF8 forces it.
+#   * bbot shells out to ansible-playbook from the tool venv's Scripts dir.
+#
+# `uv tool upgrade bbot` preserves this file; the venv patches it depends on
+# (sitecustomize.py, fcntl/pwd/grp/pexpect shims) do NOT survive a reinstall.
+set -euo pipefail
+
+: "${HOME:=$(cygpath -u "$USERPROFILE")}"
+export HOME
+
+BBOT_TOOL_DIR="${BBOT_TOOL_DIR:-$HOME/AppData/Roaming/uv/tools/bbot}"
+BBOT_PY="$BBOT_TOOL_DIR/Scripts/python.exe"
+
+export PATH="$HOME/.local/bin:$BBOT_TOOL_DIR/Scripts:$PATH"
+export PYTHONUTF8=1
+export SSL_CERT_FILE="$BBOT_TOOL_DIR/Lib/site-packages/certifi/cacert.pem"
+
+if [ -d "/c/Program Files/OpenSSL-Win64/bin" ]; then
+  export OPENSSL_MODULES="C:\\Program Files\\OpenSSL-Win64\\bin"
+fi
+
+exec "$BBOT_PY" -m bbot.cli "$@"

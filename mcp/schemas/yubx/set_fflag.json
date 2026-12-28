@@ -1,0 +1,1 @@
+{"name":"set_fflag","description":"Override a FastFlag lookup locally.","parameters":{"properties":{"name":{"description":"FastFlag name.","type":"string"},"value":{"description":"any JSON value"}},"required":["name","value"],"type":"object"}}

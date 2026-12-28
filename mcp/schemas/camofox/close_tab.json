@@ -1,0 +1,1 @@
+{"name":"close_tab","description":"Close a browser tab and release resources. Always close tabs when done to free memory.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"tabId":{"description":"Tab ID from create_tab","minLength":1,"type":"string"}},"required":["tabId"],"type":"object"}}

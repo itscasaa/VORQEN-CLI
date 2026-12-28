@@ -1,0 +1,1 @@
+{"name":"camofox_close_session","description":"Close all browser tabs for a user session. Use for complete cleanup when done with a browsing session.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"tabId":{"description":"Any tab ID from the session to identify the user","type":"string"}},"required":["tabId"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"validate_setup","description":"Validates that all external tools (nuclei, subfinder, etc.) are installed.","parameters":{"additionalProperties":false,"properties":{},"type":"object"}}

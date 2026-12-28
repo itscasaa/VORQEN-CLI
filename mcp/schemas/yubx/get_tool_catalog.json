@@ -1,0 +1,1 @@
+{"name":"get_tool_catalog","description":"Every tool this server exposes, grouped by category, with its danger level (read, write or exec) and whether the owner has it enabled. Use get_context for a first look at the game and this tool to see what you are allowed to do.","parameters":{"properties":{},"type":"object"}}

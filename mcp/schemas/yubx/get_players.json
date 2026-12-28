@@ -1,0 +1,1 @@
+{"name":"get_players","description":"All Players with UserId, Name, DisplayName, Team, character health, position, walkspeed, jumppower.","parameters":{"properties":{},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"go_back","description":"Navigate backward in browser history (Back button). Returns new page URL.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"tabId":{"description":"Tab ID from create_tab","minLength":1,"type":"string"}},"required":["tabId"],"type":"object"}}

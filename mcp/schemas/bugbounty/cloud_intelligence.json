@@ -1,0 +1,1 @@
+{"name":"cloud_intelligence","description":"Performs Cloud Asset Discovery \u0026 Takeover analysis.\nChecks for dangling CNAMEs, open S3/Azure/GCP buckets, and secrets in JS files.","parameters":{"additionalProperties":false,"properties":{"target":{"description":"Target domain","type":"string"}},"required":["target"],"type":"object"}}

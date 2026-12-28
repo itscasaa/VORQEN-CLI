@@ -1,0 +1,1 @@
+{"name":"get_local_player","description":"Detailed LocalPlayer snapshot: character parts, gear, backpack, playergui roots, camera CFrame.","parameters":{"properties":{},"type":"object"}}

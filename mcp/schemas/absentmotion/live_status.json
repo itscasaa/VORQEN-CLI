@@ -1,0 +1,1 @@
+{"name":"live_status","description":"Get real-time status of the running AbsentMotion Live App Bridge (open project, playhead frame, playing state, selected layer, undo/redo availability).","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

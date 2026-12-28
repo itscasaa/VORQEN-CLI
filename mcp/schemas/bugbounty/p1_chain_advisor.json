@@ -1,0 +1,1 @@
+{"name":"p1_chain_advisor","description":"Returns step-by-step guides to turn a Low/Medium bug into a Critical P1/P2.","parameters":{"additionalProperties":false,"properties":{"vulnerability_type":{"description":"e.g., 'xss', 'open_redirect', 'lfi', 'ssrf'.","type":"string"}},"required":["vulnerability_type"],"type":"object"}}

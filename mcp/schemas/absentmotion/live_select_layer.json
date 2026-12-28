@@ -1,0 +1,1 @@
+{"name":"live_select_layer","description":"Select a specific layer (or clear selection with null) in the running AbsentMotion Live UI.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","additionalProperties":false,"properties":{"layerId":{"description":"Layer ID to select, or null to deselect","type":["string","null"]}},"required":["layerId"],"type":"object"}}

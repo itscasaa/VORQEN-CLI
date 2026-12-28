@@ -1,0 +1,1 @@
+{"name":"write_file","description":"Write a workspace-relative file. Extension blacklist enforced by writefile (no .exe/.dll/.bat/etc).","parameters":{"properties":{"content":{"description":"Text to write.","type":"string"},"path":{"description":"File path relative to the workspace folder, with forward slashes.","type":"string"}},"required":["path","content"],"type":"object"}}

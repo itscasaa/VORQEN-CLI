@@ -1,0 +1,1 @@
+{"name":"get_ui_library","description":"Return one UI library entry with source URLs, docs, license, features, notes, and known variants.","parameters":{"additionalProperties":false,"properties":{"library":{"description":"Library ID, name, or alias.","type":"string"}},"required":["library"],"type":"object"}}

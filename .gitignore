@@ -1,0 +1,40 @@
+# Credentials & Sensitive Configs (NEVER COMMIT)
+.env
+.env.*
+*.pem
+*.key
+.credentials-key
+oauth_creds.json
+google_accounts.json
+mcp_config.json
+models.json
+config/mcp_config.local.json
+config/models.local.json
+
+# Node / Python / Rust Build Artifacts & Dependencies
+node_modules/
+venv/
+.venv/
+bb_venv/
+__pycache__/
+*.pyc
+*.pyo
+target/
+
+# Runtime Data, Logs, Sessions & Reports
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.bak*
+runs/
+reports/
+brain/
+conversations/
+cache/
+
+# Large Local Binaries (>50MB)
+agy.exe
+*.zip
+*.tar.gz
+*.7z

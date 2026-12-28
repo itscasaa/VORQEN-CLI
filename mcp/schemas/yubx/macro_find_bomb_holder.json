@@ -1,0 +1,1 @@
+{"name":"macro_find_bomb_holder","description":"Custom for pass-the-bomb style games: find any highlighted player + any BombFood-like tagged part.","parameters":{"properties":{},"type":"object"}}

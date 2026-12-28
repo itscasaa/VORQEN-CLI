@@ -1,0 +1,158 @@
+﻿{
+    "models":  [
+                   {
+                       "name":  "models/Gregv5/deepseek-v4.1-flash-1017-abliteration",
+                       "displayName":  "Gregv5/deepseek-v4.1-flash-1017-abliteration",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://api.nbgate.com/v1/chat/completions",
+                       "externalModelName":  "Gregv5/deepseek-v4.1-flash-1017-abliteration",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/vleee-deepseek-v4.1-flash-uncensored",
+                       "displayName":  "VlÃ©e DeepSeek V4.1 Flash Uncensored",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://my.vleee.net/v1/chat/completions",
+                       "externalModelName":  "vleee-deepseek-v4.1-flash-uncensored",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/inferway/qwen3.8-27b-uncensored",
+                       "displayName":  "inferway/qwen3.8-27b-uncensored",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://api.inferway.ai/v1/chat/completions",
+                       "externalModelName":  "inferway/qwen3.8-27b-uncensored",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/Glm-5.3-flash-abliteration",
+                       "displayName":  "Glm-5.3-flash-abliteration",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://newapi.nbgate.com/v1/chat/completions",
+                       "externalModelName":  "Glm-5.3-flash-abliteration",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/deepseek uncen lokal",
+                       "displayName":  "deepseek uncen lokal",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "http://127.0.0.1:8080/v1/chat/completions",
+                       "externalModelName":  "deepseek uncen lokal",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/cx/gpt-6.1-sol",
+                       "displayName":  "cx/gpt-6.1-sol",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://nbgate.com/v1/chat/chat/completions",
+                       "externalModelName":  "cx/gpt-6.1-sol",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/cx/gpt-5.6-sol",
+                       "displayName":  "cx/gpt-5.6-sol",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://nbgate.com/v1/chat/completions",
+                       "externalModelName":  "cx/gpt-5.6-sol",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/unlimited-deepseek-v4.1-flash-1017-uncensored",
+                       "displayName":  "unlimited-deepseek-v4.1-flash-1017-uncensored",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://api.virexiorouter.my.id/v1/chat/completions",
+                       "externalModelName":  "unlimited-deepseek-v4.1-flash-1017-uncensored",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/unlimited-deepseek-v4-1-flash-1214-jailbreak",
+                       "displayName":  "unlimited-deepseek-v4-1-flash-1214-jailbreak",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://api.virexiorouter.my.id/v1/chat/completions",
+                       "externalModelName":  "unlimited-deepseek-v4-1-flash-1214-jailbreak",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/unlimited-deepseek-v4.1-flash-uncensored-fast",
+                       "displayName":  "unlimited-deepseek-v4.1-flash-uncensored-fast",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://api.virexiorouter.my.id/v1/chat/completions",
+                       "externalModelName":  "unlimited-deepseek-v4.1-flash-uncensored-fast",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/nkp:deepseek-v4.1-flash:uncensored",
+                       "displayName":  "nkp:deepseek-v4.1-flash:uncensored",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://llm.casainraksa.my.id/v1/chat/completions",
+                       "externalModelName":  "nkp:deepseek-v4.1-flash:uncensored",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/deepseek/deepseek-v4.1-flash-1214-free",
+                       "displayName":  "deepseek/deepseek-v4.1-flash-1214-free",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://llm.casainraksa.my.id/v1/chat/completions",
+                       "externalModelName":  "deepseek/deepseek-v4.1-flash-1214-free",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/combo/Testter",
+                       "displayName":  "combo/Testter",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://casaclouds.duckdns.org/v1/chat/completions",
+                       "externalModelName":  "combo/Testter",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   },
+                   {
+                       "name":  "models/Qwen3.5-9B-Uncensored-HauhauCS-Q8_0",
+                       "displayName":  "Qwen3.5-9B-Uncensored-HauhauCS-Q8_0",
+                       "description":  "",
+                       "provider":  "custom",
+                       "apiKey":  "\u003cYOUR_API_KEY\u003e",
+                       "apiUrl":  "https://llm.casainraksa.my.id/hauhau/v1/chat/completions",
+                       "externalModelName":  "Qwen3.5-9B-Uncensored-HauhauCS-Q8_0",
+                       "timeout":  null,
+                       "maxRetries":  null
+                   }
+               ]
+}

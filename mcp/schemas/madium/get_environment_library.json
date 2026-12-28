@@ -1,0 +1,1 @@
+{"name":"get_environment_library","description":"Return every documented function, signature, alias, note, error, and example in one bundled environment library.","parameters":{"additionalProperties":false,"properties":{"library":{"type":"string"}},"required":["library"],"type":"object"}}

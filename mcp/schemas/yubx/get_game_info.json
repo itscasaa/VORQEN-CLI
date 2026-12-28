@@ -1,0 +1,1 @@
+{"name":"get_game_info","description":"PlaceId, GameId, JobId, DistributedGameTime, ServerTime, PlaceVersion, IsPrivate, player count.","parameters":{"properties":{},"type":"object"}}

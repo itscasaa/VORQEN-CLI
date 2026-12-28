@@ -1,0 +1,1 @@
+{"name":"live_close_editor","description":"Close the currently open project in the running AbsentMotion Live UI and return to the Home screen.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

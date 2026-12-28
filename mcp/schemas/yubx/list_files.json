@@ -1,0 +1,1 @@
+{"name":"list_files","description":"listfiles(path) - array of workspace-relative paths.","parameters":{"properties":{"path":{"description":"File path relative to the workspace folder, with forward slashes.","type":"string"}},"required":["path"],"type":"object"}}

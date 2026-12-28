@@ -1,0 +1,57 @@
+{
+  "fast": {
+    "description": "Quick parallel recon (~1-3 min): passive subdomains, DNS validation, HTTP tech/TLS inventory, archive URLs, active crawl, and auto-compiled REPORT.md.",
+    "subdomains": ["subfinder", "assetfinder"],
+    "dns": true,
+    "http": true,
+    "ports": false,
+    "archives": ["gau", "waybackurls"],
+    "crawl": ["katana"],
+    "nuclei": false,
+    "rate_limit": 20,
+    "concurrency": 15,
+    "tool_timeout": 150
+  },
+  "single": {
+    "description": "Single host/URL recon (~1-3 min): skip subdomain enum; run httpx, naabu top-100, katana, gau, nuclei (medium/high/critical), and auto-report.",
+    "subdomains": [],
+    "dns": false,
+    "http": true,
+    "ports": true,
+    "archives": ["gau"],
+    "crawl": ["katana"],
+    "nuclei": true,
+    "nuclei_severity": "medium,high,critical",
+    "rate_limit": 20,
+    "concurrency": 15,
+    "tool_timeout": 180
+  },
+  "web": {
+    "description": "Standard web security assessment recon (~3-8 min): passive subdomains, DNS, httpx, naabu top-100, gau+wayback, katana, nuclei (medium/high/critical), and auto-report.",
+    "subdomains": ["subfinder", "assetfinder"],
+    "dns": true,
+    "http": true,
+    "ports": true,
+    "archives": ["gau", "waybackurls"],
+    "crawl": ["katana"],
+    "nuclei": true,
+    "nuclei_severity": "medium,high,critical",
+    "rate_limit": 20,
+    "concurrency": 15,
+    "tool_timeout": 240
+  },
+  "full": {
+    "description": "Comprehensive surface discovery (~5-15 min): subfinder+assetfinder+amass(passive), dnsx, httpx, naabu top-100, gau+wayback, katana+hakrawler, nuclei (low..critical), and auto-report.",
+    "subdomains": ["subfinder", "assetfinder", "amass"],
+    "dns": true,
+    "http": true,
+    "ports": true,
+    "archives": ["gau", "waybackurls"],
+    "crawl": ["katana", "hakrawler"],
+    "nuclei": true,
+    "nuclei_severity": "low,medium,high,critical",
+    "rate_limit": 25,
+    "concurrency": 20,
+    "tool_timeout": 300
+  }
+}

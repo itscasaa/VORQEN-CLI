@@ -1,0 +1,11 @@
+[package]
+name = "agy2-recall"
+version = "0.1.0"
+edition = "2021"
+description = "Ultra-fast Rust conversation search & context recall engine for agy2"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
+codegen-units = 1

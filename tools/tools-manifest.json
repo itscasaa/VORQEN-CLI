@@ -1,0 +1,83 @@
+{
+  "version": "1.0.0",
+  "description": "Registry repositori tool keamanan & toolchain lokal VORQEN-CLI (AGY2)",
+  "git_tools_dir": "%USERPROFILE%/.agents/tools",
+  "repositories": [
+    {
+      "name": "APIClient",
+      "url": "https://github.com/NDevTK/APIClient.git",
+      "shim": "apiclient.cmd",
+      "category": "api",
+      "description": "Concolic browser untuk pemetaan permukaan API & penemuan kerentanan otomatis"
+    },
+    {
+      "name": "burp-ai-agent",
+      "url": "https://github.com/six2dez/burp-ai-agent.git",
+      "shim": "burp-ai-agent.cmd",
+      "category": "proxy",
+      "description": "Ekstensi AI Agent terintegrasi untuk Burp Suite"
+    },
+    {
+      "name": "jwt_tool",
+      "url": "https://github.com/ticarpi/jwt_tool.git",
+      "shim": "jwt_tool.cmd",
+      "category": "auth",
+      "description": "Validasi, manipulasi klaim, alg=none, key confusion, & cracking JWT"
+    },
+    {
+      "name": "NetExec",
+      "url": "https://github.com/Pennyw0rth/NetExec.git",
+      "shim": "nxc.cmd",
+      "category": "ad",
+      "description": "Otomasi enumerasi & eksploitasi jaringan Active Directory (SMB/LDAP/WinRM/MSSQL)"
+    },
+    {
+      "name": "PayloadsAllTheThings",
+      "url": "https://github.com/swisskyrepo/PayloadsAllTheThings.git",
+      "shim": "payloads.cmd",
+      "category": "reference",
+      "description": "Korpus offline payload Web, API, Cloud, & Active Directory"
+    },
+    {
+      "name": "SSTImap",
+      "url": "https://github.com/vladko312/SSTImap.git",
+      "shim": "sstimap.cmd",
+      "category": "vuln",
+      "description": "Deteksi dan eksploitasi interaktif Server-Side Template Injection (SSTI)"
+    },
+    {
+      "name": "WAFFEN",
+      "url": "https://github.com/akhatkulov/WAFFEN.git",
+      "patch": "tools/patches/waffen-agy2.patch",
+      "shim": "waffen.cmd",
+      "category": "evasion",
+      "description": "Fingerprinting WAF, riset rantai bypass/evasion, & GraphQL introspection testing"
+    }
+  ],
+  "go_tools": [
+    "github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest",
+    "github.com/projectdiscovery/dnsx/cmd/dnsx@latest",
+    "github.com/projectdiscovery/httpx/cmd/httpx@latest",
+    "github.com/projectdiscovery/naabu/v2/cmd/naabu@latest",
+    "github.com/projectdiscovery/katana/cmd/katana@latest",
+    "github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest",
+    "github.com/tomnomnom/assetfinder@latest",
+    "github.com/tomnomnom/httprobe@latest",
+    "github.com/tomnomnom/waybackurls@latest",
+    "github.com/tomnomnom/unfurl@latest",
+    "github.com/tomnomnom/anew@latest",
+    "github.com/tomnomnom/qsreplace@latest",
+    "github.com/lc/gau/v2/cmd/gau@latest",
+    "github.com/jaeles-project/gospider@latest",
+    "github.com/hakluke/hakrawler@latest",
+    "github.com/ffuf/ffuf/v2@latest",
+    "github.com/OJ/gobuster/v3@latest",
+    "github.com/hahwul/dalfox/v2@latest"
+  ],
+  "python_tools": [
+    "arjun",
+    "sqlmap",
+    "mitmproxy",
+    "bbot"
+  ]
+}

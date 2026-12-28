@@ -1,0 +1,1 @@
+{"name":"append_file","description":"Append to a workspace-relative file.","parameters":{"properties":{"content":{"description":"Text to write.","type":"string"},"path":{"description":"File path relative to the workspace folder, with forward slashes.","type":"string"}},"required":["path","content"],"type":"object"}}

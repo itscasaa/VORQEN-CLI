@@ -1,0 +1,1 @@
+{"name":"decompile_script","description":"Return the decompiled source of a script by path.","parameters":{"properties":{"path":{"description":"Luau expression that evaluates to an Instance, for example workspace.Map or game:GetService('Players').LocalPlayer.","type":"string"}},"required":["path"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"get_lua_help","description":"Cheat-sheet of the YuB-X Luau globals an AI can use inside execute_lua (getscripts, decompile, hookfunction, gethiddenproperty, getgc, etc.).","parameters":{"properties":{},"type":"object"}}

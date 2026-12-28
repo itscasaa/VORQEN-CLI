@@ -1,0 +1,1 @@
+{"name":"list_effect_categories","description":"List all built-in effect categories and how many effects exist in each.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

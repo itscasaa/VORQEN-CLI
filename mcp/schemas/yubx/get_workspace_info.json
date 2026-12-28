@@ -1,0 +1,1 @@
+{"name":"get_workspace_info","description":"Workspace-level info: Gravity, DistributedGameTime, current camera subject, active fog.","parameters":{"properties":{},"type":"object"}}

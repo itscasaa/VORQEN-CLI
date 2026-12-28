@@ -1,0 +1,1 @@
+{"name":"set_fps_cap","description":"Set FPS cap (clamped 30-500).","parameters":{"properties":{"cap":{"description":"Frame rate cap, clamped to 30..500. Default 240.","type":"integer"}},"type":"object"}}

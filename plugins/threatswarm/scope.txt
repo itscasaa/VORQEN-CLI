@@ -1,0 +1,16 @@
+# ThreatSwarm scope - authorized targets only.
+# Format: CIDR, single IP, or domain. Lines starting with # are ignored.
+
+# --- lab / internal ---
+192.168.1.0/24
+10.0.0.0/24
+testlab.local
+
+# --- intel / API endpoints (read-only lookups) ---
+services.nvd.nist.gov
+api.github.com
+api.abuseipdb.com
+www.virustotal.com
+api.shodan.io
+urlscan.io
+crt.sh

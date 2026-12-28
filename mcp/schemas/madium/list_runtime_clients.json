@@ -1,0 +1,1 @@
+{"name":"list_runtime_clients","description":"List every module connected through the existing Madium named-pipe protocol.","parameters":{"additionalProperties":false,"properties":{},"required":[],"type":"object"}}

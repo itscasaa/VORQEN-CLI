@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+AGY2_BIN="${LOCALAPPDATA}/agy2/bin/agy.exe"
+if [ ! -f "$AGY2_BIN" ] && [ -f "${LOCALAPPDATA}/agy/bin/agy.exe" ]; then
+  mkdir -p "${LOCALAPPDATA}/agy2/bin"
+  cp "${LOCALAPPDATA}/agy/bin/agy.exe" "$AGY2_BIN"
+fi
+AGY_BIN="$AGY2_BIN" AGY_DATA_DIR_NAME="antigravity-ag2" exec node "${LOCALAPPDATA}/agy2/free-antigravity-cli/dist/cli.js" "$@"

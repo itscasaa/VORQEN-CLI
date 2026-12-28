@@ -1,0 +1,1 @@
+{"name":"get_scripts","description":"List client-runnable scripts (LocalScript/ModuleScript/RunContext=Client Script). Uses getscripts(), which leaves out scripts inside CoreGui or CorePackages except those under gethui().","parameters":{"properties":{},"type":"object"}}

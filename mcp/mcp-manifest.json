@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "description": "Manifest MCP Server aktif pada ekosistem VORQEN-CLI (AGY2)",
+  "servers": [
+    {
+      "name": "absentmotion",
+      "bundled_in_repo": "mcp/servers/absentmotion-mcp",
+      "runtime": "node",
+      "install_dir": "%USERPROFILE%/absentmotion-mcp",
+      "setup_cmd": "npm install && npm run build",
+      "description": "90+ tool otomasi motion design, timeline video, keyframe, efek visual, dan live canvas AbsentMotion"
+    },
+    {
+      "name": "bugbounty",
+      "bundled_in_repo": "mcp/servers/BugBountyMCP",
+      "upstream": "https://github.com/MauricioDuarte100/BugBountyMCP.git",
+      "patch": "tools/patches/bugbountymcp-agy2.patch",
+      "runtime": "python",
+      "install_dir": "%USERPROFILE%/BugBountyMCP",
+      "setup_cmd": "python -m venv bb_venv && bb_venv\\Scripts\\pip install -r requirements.txt",
+      "description": "Recon otomatis, smart fuzzer, vulnerability scanner, cloud intel, dan P1 exploit chain advisor"
+    },
+    {
+      "name": "camofox",
+      "bundled_in_repo": "mcp/servers/camofox-mcp",
+      "upstream": "https://github.com/redf0x1/camofox-mcp.git",
+      "runtime": "node",
+      "install_dir": "%USERPROFILE%/camofox-mcp",
+      "setup_cmd": "npm install && npm run build",
+      "description": "47 tool browser anti-deteksi (stealth automation, SPA crawling, ekstraksi DOM, profil cookie, screenshot)"
+    },
+    {
+      "name": "cve-mcp",
+      "bundled_in_repo": "mcp/servers/cve-mcp-server",
+      "upstream": "https://github.com/mukul975/cve-mcp-server.git",
+      "runtime": "python",
+      "install_dir": "%USERPROFILE%/cve-mcp-server",
+      "setup_cmd": "python -m venv venv && venv\\Scripts\\pip install -e .",
+      "description": "Intelijen CVE real-time, skor EPSS, CISA KEV, ketersediaan PoC/Exploit, reputasi IP/Domain, & audit dependensi"
+    },
+    {
+      "name": "cybermes",
+      "upstream": "https://github.com/Zyrexnn/Cybermes.git",
+      "custom_skills_overlay": "mcp/servers/cybermes-custom-skills",
+      "runtime": "node",
+      "install_dir": "%USERPROFILE%/Cybermes",
+      "setup_cmd": "cd npm && npm install",
+      "description": "Validasi scope pentest, crawling, Nuclei scan, secret scanner, pelacakan temuan (evidence), & generator laporan PDF"
+    }
+  ]
+}

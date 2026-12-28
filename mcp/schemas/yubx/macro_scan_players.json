@@ -1,0 +1,1 @@
+{"name":"macro_scan_players","description":"Player+character deep scan: position, health, tools, backpack, character size.","parameters":{"properties":{},"type":"object"}}

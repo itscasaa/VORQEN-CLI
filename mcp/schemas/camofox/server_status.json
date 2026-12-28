@@ -1,0 +1,1 @@
+{"name":"server_status","description":"Check CamoFox server health and browser connection. Call first to verify server is running. Returns version, browser status, and active tab count.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

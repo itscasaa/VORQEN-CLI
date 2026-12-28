@@ -1,0 +1,1 @@
+{"name":"list_transitions","description":"List all 34 built-in AbsentMotion cut transitions supported by apply_transition.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

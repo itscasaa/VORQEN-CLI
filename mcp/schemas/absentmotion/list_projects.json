@@ -1,0 +1,1 @@
+{"name":"list_projects","description":"List all AbsentMotion projects installed on this PC with metadata (id, title, resolution, fps, duration, size, modified time).","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","additionalProperties":false,"properties":{"query":{"description":"Optional filter by title or ID","type":"string"}},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"ai_clear_console","description":"Truncate the AI output log. Call before running a script so the next ai_read_console shows only that run's output.","parameters":{"properties":{},"type":"object"}}

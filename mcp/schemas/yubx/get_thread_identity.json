@@ -1,0 +1,1 @@
+{"name":"get_thread_identity","description":"Current executor thread identity (integer).","parameters":{"properties":{},"type":"object"}}

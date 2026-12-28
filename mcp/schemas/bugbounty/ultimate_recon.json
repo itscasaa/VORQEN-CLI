@@ -1,0 +1,1 @@
+{"name":"ultimate_recon","description":"Executes a 'God Level' reconnaissance workflow.\nCombines Subfinder, Amass, Puredns validation, and HTTPx probing.","parameters":{"additionalProperties":false,"properties":{"domain":{"description":"Target domain (e.g., example.com)","type":"string"}},"required":["domain"],"type":"object"}}

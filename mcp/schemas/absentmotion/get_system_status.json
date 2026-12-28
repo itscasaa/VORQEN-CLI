@@ -1,0 +1,1 @@
+{"name":"get_system_status","description":"Check AbsentMotion installation, available projects, effect catalog size, JVM helper JAR status, and Live App Bridge connectivity.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

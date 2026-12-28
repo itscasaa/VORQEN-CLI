@@ -1,0 +1,1 @@
+{"name":"set_thread_identity","description":"Elevate the executor thread to identity `id` (typically 8 for full access).","parameters":{"properties":{"id":{"description":"Thread identity number, typically 8 for full access. Default 8.","type":"integer"}},"type":"object"}}

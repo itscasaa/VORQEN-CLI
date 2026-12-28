@@ -1,0 +1,1 @@
+{"name":"list_project_backups","description":"List available version backups for a project.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","additionalProperties":false,"properties":{"project":{"description":"Project ID or title","type":"string"}},"required":["project"],"type":"object"}}

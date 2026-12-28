@@ -1,0 +1,44 @@
+{
+  "profiles": {
+    "minimal": {
+      "description": "Ultra hemat token: matikan semua MCP & plugin berat",
+      "mcp_enabled": [],
+      "plugins": { "threatswarm": false, "superpowers": false }
+    },
+    "coding": {
+      "description": "Mode coding/dev: matikan semua cyber MCP & threatswarm, aktifkan superpowers",
+      "mcp_enabled": [],
+      "plugins": { "threatswarm": false, "superpowers": true }
+    },
+    "recon": {
+      "description": "Mode recon aktif: hanya cybermes + bugbounty + threatswarm",
+      "mcp_enabled": ["cybermes", "bugbounty"],
+      "plugins": { "threatswarm": true, "superpowers": false }
+    },
+    "web": {
+      "description": "Mode web/SPA manual: hanya cybermes + camofox + threatswarm",
+      "mcp_enabled": ["cybermes", "camofox"],
+      "plugins": { "threatswarm": true, "superpowers": false }
+    },
+    "cve": {
+      "description": "Mode riset CVE & threat intel: hanya cve-mcp + threatswarm",
+      "mcp_enabled": ["cve-mcp"],
+      "plugins": { "threatswarm": true, "superpowers": false }
+    },
+    "report": {
+      "description": "Mode susun laporan pasca-recon: hanya cybermes (record finding + PDF), matikan MCP recon berat",
+      "mcp_enabled": ["cybermes"],
+      "plugins": { "threatswarm": false, "superpowers": false }
+    },
+    "all-sec": {
+      "description": "Semua security MCP aktif (cybermes, bugbounty, camofox, cve-mcp), madium mati",
+      "mcp_enabled": ["cybermes", "bugbounty", "camofox", "cve-mcp"],
+      "plugins": { "threatswarm": true, "superpowers": false }
+    },
+    "roblox": {
+      "description": "Khusus Roblox/Luau: hanya madium aktif",
+      "mcp_enabled": ["madium"],
+      "plugins": { "threatswarm": false, "superpowers": false }
+    }
+  }
+}

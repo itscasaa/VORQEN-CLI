@@ -1,0 +1,1 @@
+{"name":"get_upvalues","description":"Read upvalues of a function referenced by expression (e.g. 'getgc()[42]', 'someModule.doThing').","parameters":{"properties":{"functionExpr":{"description":"Luau expression that evaluates to a function, for example getgc()[42].","type":"string"}},"required":["functionExpr"],"type":"object"}}

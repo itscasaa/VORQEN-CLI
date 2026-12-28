@@ -1,0 +1,1 @@
+{"name":"cleanup_unused_media","description":"Remove unreferenced \u003cmedia\u003e declarations from a project XML to keep the project clean.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","additionalProperties":false,"properties":{"project":{"description":"Project ID or title","type":"string"}},"required":["project"],"type":"object"}}

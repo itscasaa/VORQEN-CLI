@@ -1,0 +1,1 @@
+The full Madium environment reference is bundled with this server. Runtime tools require a connected module client; runtime_status reports the pipe owner and clients. Prefer captured execution when return values matter.

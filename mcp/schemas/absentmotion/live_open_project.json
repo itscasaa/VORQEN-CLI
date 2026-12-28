@@ -1,0 +1,1 @@
+{"name":"live_open_project","description":"Open a project directly inside the running AbsentMotion Live UI window.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","additionalProperties":false,"properties":{"project":{"description":"Project ID or title to open in the live editor","type":"string"}},"required":["project"],"type":"object"}}

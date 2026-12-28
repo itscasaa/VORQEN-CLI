@@ -1,0 +1,27 @@
+{
+  "name": "absentmotion-mcp",
+  "version": "1.0.0",
+  "description": "Complete Hybrid MCP Server for AbsentMotion PC (Direct XML/Timeline/Keyframe/Effect Engine + Headless Native Render/Export + Live App Bridge)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "absentmotion-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:jvm": "powershell -ExecutionPolicy Bypass -File scripts/build-jvm.ps1",
+    "build:all": "npm run build && npm run build:jvm",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "test:smoke": "node scripts/smoke-test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "fast-xml-parser": "^5.0.9",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

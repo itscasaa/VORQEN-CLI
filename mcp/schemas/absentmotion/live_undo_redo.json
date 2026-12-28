@@ -1,0 +1,1 @@
+{"name":"live_undo_redo","description":"Trigger Undo or Redo directly inside the running AbsentMotion Live UI.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","additionalProperties":false,"properties":{"action":{"enum":["undo","redo"],"type":"string"}},"required":["action"],"type":"object"}}

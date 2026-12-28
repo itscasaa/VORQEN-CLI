@@ -1,0 +1,1 @@
+{"name":"macro_dump_remotes","description":"Enumerate every RemoteEvent/Function under a root and group by parent path.","parameters":{"properties":{"root":{"description":"Luau expression for the Instance to search under. Default game.","type":"string"}},"type":"object"}}

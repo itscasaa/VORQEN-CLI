@@ -1,0 +1,1 @@
+{"name":"get_calling_script","description":"The script owning the current thread (in this MCP context, whatever executor thread invoked the tool).","parameters":{"properties":{},"type":"object"}}

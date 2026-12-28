@@ -1,0 +1,1 @@
+{"name":"set_clipboard","description":"Copy text to the system clipboard.","parameters":{"properties":{"text":{"description":"Text to place on the clipboard.","type":"string"}},"required":["text"],"type":"object"}}

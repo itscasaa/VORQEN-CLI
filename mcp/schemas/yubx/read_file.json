@@ -1,0 +1,1 @@
+{"name":"read_file","description":"Read a workspace-relative file (readfile). Refuses absolute paths.","parameters":{"properties":{"path":{"description":"File path relative to the workspace folder, with forward slashes.","type":"string"}},"required":["path"],"type":"object"}}

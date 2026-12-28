@@ -1,0 +1,1 @@
+{"name":"list_actors","description":"List active actor states, thread status, and current actor identity when available.","parameters":{"additionalProperties":false,"properties":{"pid":{"description":"Target client PID. Omit to use the configured or newest client.","minimum":1,"type":"integer"}},"required":[],"type":"object"}}

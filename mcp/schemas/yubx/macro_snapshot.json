@@ -1,0 +1,1 @@
+{"name":"macro_snapshot","description":"One-shot game snapshot: game info + players + services present + local player GUI roots.","parameters":{"properties":{},"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"get_hidden_ui","description":"Return the full name of the executor's protected UI container (gethui()). Use it as the parent for ScreenGuis you create.","parameters":{"properties":{},"type":"object"}}

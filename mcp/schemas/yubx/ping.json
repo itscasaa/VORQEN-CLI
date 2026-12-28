@@ -1,0 +1,1 @@
+{"name":"ping","description":"Server liveness check. Returns {ok:true, uptimeSec, port}.","parameters":{"properties":{},"type":"object"}}

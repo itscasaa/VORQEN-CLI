@@ -1,0 +1,1 @@
+{"name":"get_instance_info","description":"Info about a single Instance: Name, ClassName, FullName, Parent, ChildCount, Tags, Attributes.","parameters":{"properties":{"path":{"description":"Luau expression that evaluates to an Instance, for example workspace.Map or game:GetService('Players').LocalPlayer.","type":"string"}},"required":["path"],"type":"object"}}

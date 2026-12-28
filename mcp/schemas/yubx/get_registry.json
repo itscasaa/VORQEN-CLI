@@ -1,0 +1,1 @@
+{"name":"get_registry","description":"Dump the Lua registry (large, capped in output).","parameters":{"properties":{"limit":{"description":"Maximum number of results to return. Capped at 5000 (script_grep 1000, macro_map_scripts 500); the result has a clamped field when the value was lowered.","type":"integer"}},"type":"object"}}

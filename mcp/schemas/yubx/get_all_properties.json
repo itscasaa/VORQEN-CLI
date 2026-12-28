@@ -1,0 +1,1 @@
+{"name":"get_all_properties","description":"All properties of an instance via YuB-X's getproperties().","parameters":{"properties":{"path":{"description":"Luau expression that evaluates to an Instance, for example workspace.Map or game:GetService('Players').LocalPlayer.","type":"string"}},"required":["path"],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"get_fflag","description":"Read a Roblox FastFlag/Int/String.","parameters":{"properties":{"name":{"description":"FastFlag name.","type":"string"}},"required":["name"],"type":"object"}}

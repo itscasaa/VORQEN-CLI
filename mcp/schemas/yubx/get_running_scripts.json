@@ -1,0 +1,1 @@
+{"name":"get_running_scripts","description":"Scripts currently running threads. Uses getrunningscripts().","parameters":{"properties":{},"type":"object"}}

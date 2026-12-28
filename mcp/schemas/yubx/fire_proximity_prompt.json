@@ -1,0 +1,1 @@
+{"name":"fire_proximity_prompt","description":"Trigger a ProximityPrompt at path (uses fireproximityprompt).","parameters":{"properties":{"path":{"description":"Luau expression that evaluates to an Instance, for example workspace.Map or game:GetService('Players').LocalPlayer.","type":"string"}},"required":["path"],"type":"object"}}

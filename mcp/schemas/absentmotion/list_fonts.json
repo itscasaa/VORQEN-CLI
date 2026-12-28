@@ -1,0 +1,1 @@
+{"name":"list_fonts","description":"List all installed fonts in AbsentMotion (builtin, google, and imported).","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

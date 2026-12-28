@@ -1,0 +1,1 @@
+{"name":"delete_profile","description":"Delete a saved browser profile from disk. Removes the profile's cookie data permanently.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{"profileId":{"description":"Profile name to delete","minLength":1,"type":"string"}},"required":["profileId"],"type":"object"}}

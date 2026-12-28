@@ -1,0 +1,161 @@
+﻿diff --git a/waffen/cli.py b/waffen/cli.py
+index 699f75d..9df9429 100644
+--- a/waffen/cli.py
++++ b/waffen/cli.py
+@@ -3515,6 +3515,12 @@ def build_parser() -> argparse.ArgumentParser:
+ 
+ 
+ def main(argv=None) -> int:
++    for _stream in (sys.stdout, sys.stderr):
++        if hasattr(_stream, "reconfigure"):
++            try:
++                _stream.reconfigure(encoding="utf-8", errors="replace")
++            except Exception:
++                pass
+     args = build_parser().parse_args(argv)
+     from .mutate import load_plugins
+     load_plugins()
+diff --git a/waffen/core/oracle.py b/waffen/core/oracle.py
+index 65a3664..a744fd4 100644
+--- a/waffen/core/oracle.py
++++ b/waffen/core/oracle.py
+@@ -274,6 +274,7 @@ class Oracle:
+                                      timeout=self.t.timeout + 5).stdout.decode("utf-8", "replace")
+             else:
+                 out = subprocess.run(cmd, capture_output=True, text=True,
++                                     encoding="utf-8", errors="replace",
+                                      timeout=self.t.timeout + 5).stdout
+         except Exception as exc:
+             import sys
+diff --git a/waffen/core/sequence.py b/waffen/core/sequence.py
+index 4aaf556..25f18d8 100644
+--- a/waffen/core/sequence.py
++++ b/waffen/core/sequence.py
+@@ -221,6 +221,7 @@ class SequenceRunner:
+ 
+         try:
+             out = subprocess.run(cmd, capture_output=True, text=True,
++                                 encoding="utf-8", errors="replace",
+                                  timeout=t.timeout + 5).stdout
+         except Exception:
+             return Response(DOWN, "000", 0, 0.0, ""), {}
+diff --git a/waffen/graphql/attacks.py b/waffen/graphql/attacks.py
+index 39b0cfc..96f9a5b 100644
+--- a/waffen/graphql/attacks.py
++++ b/waffen/graphql/attacks.py
+@@ -30,7 +30,7 @@ def _send(target: Target, body_str: str, sender=None) -> tuple[str, str]:
+     if target.cookie:
+         cmd += ["-b", target.cookie]
+     try:
+-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=target.timeout + 5)
++        out = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=target.timeout + 5)
+         lines = out.stdout.rsplit("\n", 1)
+         resp_body = lines[0] if len(lines) > 1 else out.stdout
+         code = lines[-1].strip().split()[0] if lines else "000"
+diff --git a/waffen/graphql/introspect.py b/waffen/graphql/introspect.py
+index b5912a9..3051cd4 100644
+--- a/waffen/graphql/introspect.py
++++ b/waffen/graphql/introspect.py
+@@ -54,7 +54,7 @@ def _send_graphql(target: Target, query: str, *, method: str = "POST",
+         cmd += ["-b", target.cookie]
+ 
+     try:
+-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=target.timeout + 5)
++        out = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=target.timeout + 5)
+         lines = out.stdout.rsplit("\n", 1)
+         resp_body = lines[0] if len(lines) > 1 else out.stdout
+         code = lines[-1].strip().split()[0] if lines else "000"
+diff --git a/waffen/recon/discover.py b/waffen/recon/discover.py
+index 5ccdae6..69d37bd 100644
+--- a/waffen/recon/discover.py
++++ b/waffen/recon/discover.py
+@@ -137,6 +137,7 @@ class InjectionDiscovery:
+ 
+         try:
+             out = subprocess.run(cmd, capture_output=True, text=True,
++                                 encoding="utf-8", errors="replace",
+                                  timeout=t.timeout + 5).stdout.strip()
+             self._requests += 1
+             return out or "000"
+diff --git a/waffen/recon/fingerprint.py b/waffen/recon/fingerprint.py
+index c951be5..6799e01 100644
+--- a/waffen/recon/fingerprint.py
++++ b/waffen/recon/fingerprint.py
+@@ -1051,7 +1051,8 @@ def _curl_sender(target):
+                "-X", t.method, f"{url}{sep}{qp}"]
+         try:
+             out = subprocess.run(cmd, capture_output=True, text=True,
+-                                  timeout=t.timeout + 5).stdout
++                                 encoding="utf-8", errors="replace",
++                                 timeout=t.timeout + 5).stdout
+         except Exception as exc:
+             import sys
+             print(f"  [warn] fingerprint probe failed: {exc}", file=sys.stderr)
+diff --git a/waffen/recon/origin.py b/waffen/recon/origin.py
+index f52ea19..e22065e 100644
+--- a/waffen/recon/origin.py
++++ b/waffen/recon/origin.py
+@@ -94,7 +94,7 @@ def _dig_mx(domain: str) -> list[str]:
+     try:
+         out = subprocess.run(
+             ["dig", "+short", "MX", domain],
+-            capture_output=True, text=True, timeout=10,
++            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=10,
+         )
+         for line in out.stdout.strip().splitlines():
+             parts = line.strip().split()
+@@ -106,7 +106,7 @@ def _dig_mx(domain: str) -> list[str]:
+         try:
+             out = subprocess.run(
+                 ["nslookup", "-type=MX", domain],
+-                capture_output=True, text=True, timeout=10,
++                capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=10,
+             )
+             for line in out.stdout.splitlines():
+                 if "mail exchanger" in line.lower():
+@@ -120,17 +120,29 @@ def _dig_mx(domain: str) -> list[str]:
+ 
+ 
+ def _dig_txt(domain: str) -> list[str]:
+-    """Get TXT records — SPF records may contain origin IPs."""
++    """Get TXT records — SPF records may contain origin IPs (falls back to nslookup on Windows)."""
+     records = []
+     try:
+         out = subprocess.run(
+             ["dig", "+short", "TXT", domain],
+-            capture_output=True, text=True, timeout=10,
++            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=10,
+         )
+         for line in out.stdout.strip().splitlines():
+             records.append(line.strip().strip('"'))
+     except (FileNotFoundError, subprocess.TimeoutExpired):
+-        pass
++        try:
++            out = subprocess.run(
++                ["nslookup", "-type=TXT", domain],
++                capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=10,
++            )
++            for line in out.stdout.splitlines():
++                s = line.strip()
++                if '"' in s:
++                    parts = s.split('"')
++                    if len(parts) >= 2:
++                        records.append("".join(parts[1::2]))
++        except (FileNotFoundError, subprocess.TimeoutExpired):
++            pass
+     return records
+ 
+ 
+diff --git a/waffen/verify/verifier.py b/waffen/verify/verifier.py
+index bb387b7..58f01b9 100644
+--- a/waffen/verify/verifier.py
++++ b/waffen/verify/verifier.py
+@@ -594,7 +594,7 @@ def _fetch_headers(target, payload: str, timeout: int | None = None) -> str:
+             cmd += ["-X", method, url]
+ 
+         cmd = apply_auth(cmd, t)  # thread --header/--cookie so CRLF verify works behind auth
+-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=to + 5).stdout
++        out = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=to + 5).stdout
+         for sep in ("\r\n\r\n", "\n\n"):
+             if sep in out:
+                 return out.split(sep, 1)[0]

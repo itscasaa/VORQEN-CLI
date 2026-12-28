@@ -1,0 +1,1 @@
+{"name":"list_ui_libraries","description":"List the bundled Roblox UI library catalog with repository, license, status, installability, and variant counts.","parameters":{"additionalProperties":false,"properties":{},"required":[],"type":"object"}}

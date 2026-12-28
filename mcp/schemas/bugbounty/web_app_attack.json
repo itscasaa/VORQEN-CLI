@@ -1,0 +1,1 @@
+{"name":"web_app_attack","description":"Executes focused Web Application Exploitation.\nFuzzes parameters and tests for SQLi, XSS, SSRF, and IDOR.","parameters":{"additionalProperties":false,"properties":{"url":{"type":"string"}},"required":["url"],"type":"object"}}

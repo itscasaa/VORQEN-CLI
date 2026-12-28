@@ -1,0 +1,1 @@
+{"name":"get_environment_function","description":"Get the bundled description, syntax, aliases, parameters, returns, errors, notes, and example for one function.","parameters":{"additionalProperties":false,"properties":{"library":{"type":"string"},"name":{"type":"string"}},"required":["name"],"type":"object"}}

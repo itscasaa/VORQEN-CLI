@@ -1,0 +1,1 @@
+{"name":"list_easing_presets","description":"List named easing curve presets supported by set_transform_keyframes, add_effect, and apply_motion_preset.","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}
