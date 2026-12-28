@@ -42,7 +42,8 @@ Seluruh komponen di dalam repositori ini telah disusun agar **100% portabel** (b
 
 ```text
 VORQEN-CLI/
-├── install.ps1                        # Script instalasi & restore otomatis seluruh ekosistem AGY2
+├── install.ps1                        # Script instalasi, auto-heal & restore otomatis seluruh ekosistem AGY2
+├── update.ps1                         # Script 1-klik tarik update terbaru dari GitHub + jalankan installer
 ├── core/
 │   ├── free-antigravity-cli/          # Engine utama AGY2 (TypeScript CLI + Local Reverse Proxy)
 │   └── agy2-recall/                   # Engine Rust pencarian & recall konteks percakapan (+ binary .exe)
@@ -139,7 +140,39 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 -WithTools -UpdateProfile
 
 # 4. (Opsional) Sekalian install seluruh binary Go (ProjectDiscovery, ffuf, dalfox, dll.) & Python tools
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -WithGoAndPythonTools -UpdateProfile
+
+# 5. PENTING: Tutup & buka ulang jendela PowerShell (atau jalankan `. $PROFILE`), lalu mulai:
+agy2
 ```
+
+### 🔄 Cara Update & Perbaikan di PC Teman / Perangkat Lain
+
+Bila Anda atau teman Anda sudah pernah melakukan `git clone` sebelumnya dan ingin mengambil pembaruan terbaru (atau memperbaiki error instalasi awal):
+
+#### Opsi A — Update Otomatis 1-Klik *(Direkomendasikan)*
+```powershell
+cd VORQEN-CLI
+git pull origin main
+powershell -ExecutionPolicy Bypass -File .\update.ps1
+```
+
+#### Opsi B — Update + Reset Bersih Konfigurasi (*Jika `agy2` Sebelumnya Error*)
+Gunakan flag `-ForceResetConfigs` bila file konfigurasi awal sempat rusak/error agar dibuat ulang secara bersih (UTF-8 tanpa BOM):
+```powershell
+cd VORQEN-CLI
+git pull origin main
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -ForceResetConfigs -WithTools -UpdateProfile
+```
+> Setelah muncul tulisan **`[SELESAI]`**, **tutup jendela PowerShell lama lalu buka jendela PowerShell baru**, kemudian jalankan `agy2` atau `agy2-yolo`.
+
+#### 🛠️ Troubleshooting Umum di PC Baru
+
+| Gejala / Pesan Error | Penyebab | Solusi Cepat |
+| :--- | :--- | :--- |
+| `'agy2' is not recognized...` | Sesi terminal lama belum memuat `PATH` baru | Tutup & buka ulang PowerShell, atau jalankan `. $PROFILE` |
+| `Binary resmi 'agy.exe' belum ditemukan` | Antigravity CLI resmi belum terpasang di PC tersebut | Instal **Antigravity CLI (`agy`)** resmi dari [antigravity.google](https://antigravity.google), lalu jalankan `agy2` lagi |
+| Error `401 / Invalid API Key` pada Custom Model | Placeholder `<YOUR_API_KEY>` belum diganti | Jalankan `agy2 custom-models add` untuk memasukkan API key Anda, atau pilih model bawaan Gemini lewat `/model` |
+| Ingin fokus *coding* tanpa menyalakan MCP Pentest | Semua MCP keamanan aktif secara default | Jalankan `rt mode coding` atau `rt mode minimal` di terminal |
 
 ### Mengisi API Key Setelah Restore
 
