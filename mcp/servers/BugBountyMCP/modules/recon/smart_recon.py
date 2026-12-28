@@ -1,3 +1,4 @@
+import os
 
 import logging
 import asyncio
@@ -17,7 +18,7 @@ class SmartRecon:
         Runs real subfinder enumeration.
         """
         import subprocess, shutil, os
-        subfinder = shutil.which("subfinder") or r"C:\Users\ndenz\go\bin\subfinder.exe"
+        subfinder = shutil.which("subfinder") or os.path.expanduser(r"~\go\bin\subfinder.exe")
         results = set()
         if subfinder and os.path.exists(subfinder):
             try:
@@ -50,7 +51,7 @@ class SmartRecon:
         Real httpx probing with tech detection.
         """
         import subprocess, shutil, os, json, tempfile
-        httpx = shutil.which("httpx") or r"C:\Users\ndenz\go\bin\httpx.exe"
+        httpx = shutil.which("httpx") or os.path.expanduser(r"~\go\bin\httpx.exe")
         if not httpx or not os.path.exists(httpx):
             logger.warning("httpx not found, mock")
             return [{"url": f"https://{sub}", "status": 200, "tech": ["Nginx", "React"]} for sub in subdomains[:10]]

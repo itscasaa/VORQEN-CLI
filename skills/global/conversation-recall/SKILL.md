@@ -5,7 +5,7 @@ description: Mencari dan memuat ulang konteks percakapan sebelumnya dengan sanga
 
 # Conversation Recall (`agy2-recall` — Rust Engine)
 
-Binary native Rust `agy2-recall` sudah terpasang di `PATH` (`C:\Users\ndenz\.local\bin\agy2-recall.exe`) dan memindai puluhan MB file `transcript.jsonl` hanya dalam hitungan milidetik.
+Binary native Rust `agy2-recall` sudah terpasang di `PATH` (`%USERPROFILE%\.local\bin\agy2-recall.exe`) dan memindai puluhan MB file `transcript.jsonl` hanya dalam hitungan milidetik.
 
 ## Kapan Digunakan
 - Saat user berkata *"lanjutkan percakapan tentang..."*, *"tadi/kemarin kita bahas apa..."*, *"cek chat sebelumnya soal..."*, atau ingin menyambung pekerjaan dari sesi sebelumnya.

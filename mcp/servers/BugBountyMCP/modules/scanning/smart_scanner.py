@@ -1,3 +1,4 @@
+import os
 
 import logging
 import asyncio
@@ -37,7 +38,7 @@ class SmartScanner:
         Real nuclei evasion scan.
         """
         import subprocess, shutil, os
-        nuclei = shutil.which("nuclei") or r"C:\Users\ndenz\go\bin\nuclei.exe"
+        nuclei = shutil.which("nuclei") or os.path.expanduser(r"~\go\bin\nuclei.exe")
         if not nuclei or not os.path.exists(nuclei):
             return {"vulns": [], "note": "nuclei not found"}
         import asyncio
@@ -54,7 +55,7 @@ class SmartScanner:
         Real nuclei aggressive scan.
         """
         import subprocess, shutil, os, asyncio
-        nuclei = shutil.which("nuclei") or r"C:\Users\ndenz\go\bin\nuclei.exe"
+        nuclei = shutil.which("nuclei") or os.path.expanduser(r"~\go\bin\nuclei.exe")
         if not nuclei or not os.path.exists(nuclei):
             return {"vulns": ["CVE-2023-XXXX"], "note": "mock nuclei missing"}
         try:

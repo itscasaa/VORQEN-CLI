@@ -1,9 +1,8 @@
 {
-    "allowNonWorkspaceAccess":  true,
-    "artifactReviewPolicy":  "always-proceed",
-    "model":  "Gemini Carbon (Medium)",
-    "toolPermission":  "always-proceed",
-    "trustedWorkspaces":  [
-                              "%USERPROFILE%"
-                          ]
+  "allowNonWorkspaceAccess": true,
+  "artifactReviewPolicy": "always-proceed",
+  "toolPermission": "always-proceed",
+  "trustedWorkspaces": [
+    "%USERPROFILE%"
+  ]
 }
