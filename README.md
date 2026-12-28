@@ -145,7 +145,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1 -WithGoAndPythonTools -Up
 
 Setelah menjalankan `install.ps1`, lengkapi kredensial pribadi Anda pada dua file lokal berikut *(file ini diabaikan oleh `.gitignore` sehingga tidak akan pernah bocor ke Git)*:
 1. **`~/.gemini/config/mcp_config.json`** — Isi placeholder `<YOUR_VIRUSTOTAL_API_KEY>`, `<YOUR_SHODAN_API_KEY>`, `<YOUR_NVD_API_KEY>`, `<YOUR_ABUSEIPDB_KEY>`, dan `<YOUR_GITHUB_TOKEN>`.
-2. **`~/.free-antigravity/models.json`** *(atau jalankan `agy2 models add`)* — Isi `<YOUR_API_KEY>` pada provider model kustom yang Anda gunakan.
+2. **`~/.free-antigravity/models.json`** *(atau jalankan `agy2 custom-models add`)* — Isi `<YOUR_API_KEY>` pada provider model kustom yang Anda gunakan.
 
 ---
 
@@ -155,8 +155,8 @@ Setelah menjalankan `install.ps1`, lengkapi kredensial pribadi Anda pada dua fil
 ```powershell
 agy2                    # Jalankan sesi interaktif standar (terisolasi dari agy utama)
 agy2-yolo               # Jalankan sesi dengan auto-approve (--dangerously-skip-permissions)
-agy2 models list        # Lihat daftar model AI kustom yang terdaftar
-agy2 models add         # Tambah model kustom baru lewat wizard interaktif
+agy2 custom-models list # Lihat daftar model AI kustom yang terdaftar
+agy2 custom-models add  # Tambah / perbarui API key model kustom lewat wizard interaktif
 ```
 
 ### Mencari Riwayat Percakapan (`agy2-recall`)

@@ -51,7 +51,8 @@ function protect(models: CustomModelEntry[]): CustomModelEntry[] {
 export function loadModels(): CustomModelEntry[] {
   let stored: CustomModelEntry[];
   try {
-    const parsed = JSON.parse(fs.readFileSync(getModelsPath(), 'utf-8')) as { models?: CustomModelEntry[] };
+    const raw = fs.readFileSync(getModelsPath(), 'utf-8').replace(/^\uFEFF/, '');
+    const parsed = JSON.parse(raw) as { models?: CustomModelEntry[] };
     stored = Array.isArray(parsed.models) ? parsed.models : [];
   } catch (e) {
     if ((e as NodeJS.ErrnoException).code !== 'ENOENT') reportOnce(`Failed to load models: ${(e as Error).message}`);

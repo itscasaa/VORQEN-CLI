@@ -1,4 +1,4 @@
-﻿{
+{
     "allowNonWorkspaceAccess":  true,
     "artifactReviewPolicy":  "always-proceed",
     "model":  "Gemini Carbon (Medium)",

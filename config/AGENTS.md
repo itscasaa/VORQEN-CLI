@@ -1,4 +1,4 @@
-﻿# Workspace Guidelines
+# Workspace Guidelines
 
 - Keep responses direct, accurate, and practical.
 - Inspect actual system state before making assumptions.

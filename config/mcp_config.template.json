@@ -1,69 +1,57 @@
-﻿{
-    "mcpServers":  {
-                       "bugbounty":  {
-                                         "args":  [
-                                                      "%USERPROFILE%\\BugBountyMCP\\bug_bounty_mcp.py"
-                                                  ],
-                                         "command":  "%USERPROFILE%\\BugBountyMCP\\bb_venv\\Scripts\\python.exe",
-                                         "disabled":  false,
-                                         "env":  {
-                                                     "PYTHONPATH":  "%USERPROFILE%\\BugBountyMCP",
-                                                     "PYTHONUNBUFFERED":  "1",
-                                                     "VIRUSTOTAL_API_KEY":  "\u003cYOUR_VIRUSTOTAL_API_KEY\u003e",
-                                                     "SHODAN_API_KEY":  "\u003cYOUR_SHODAN_API_KEY\u003e"
-                                                 }
-                                     },
-                       "camofox":  {
-                                       "args":  [
-                                                    "%USERPROFILE%\\camofox-mcp\\dist\\index.js"
-                                                ],
-                                       "command":  "node",
-                                       "env":  {
-                                                   "CAMOFOX_URL":  "http://127.0.0.1:9377"
-                                               },
-                                       "disabled":  false
-                                   },
-                       "cybermes":  {
-                                        "args":  [
-                                                     "%USERPROFILE%\\Cybermes\\npm\\bin\\cybermes-mcp.js"
-                                                 ],
-                                        "command":  "node",
-                                        "disabled":  false
-                                    },
-                       "madium":  {
-                                      "args":  [
-                                                   "--config",
-                                                   "%USERPROFILE%\\AppData\\Local\\Madium\\MCP\\config.json"
-                                               ],
-                                      "command":  "%USERPROFILE%\\AppData\\Local\\Madium\\MCP\\madium-mcp.exe",
-                                      "disabled":  true
-                                  },
-                       "cve-mcp":  {
-                                       "command":  "%USERPROFILE%\\cve-mcp-server\\venv\\Scripts\\python.exe",
-                                       "args":  [
-                                                    "-m",
-                                                    "cve_mcp.server"
-                                                ],
-                                       "env":  {
-                                                   "PYTHONUNBUFFERED":  "1",
-                                                   "ABUSEIPDB_KEY":  "\u003cYOUR_ABUSEIPDB_KEY\u003e",
-                                                   "VIRUSTOTAL_KEY":  "\u003cYOUR_VIRUSTOTAL_KEY\u003e",
-                                                   "SHODAN_KEY":  "\u003cYOUR_SHODAN_KEY\u003e",
-                                                   "NVD_API_KEY":  "\u003cYOUR_NVD_API_KEY\u003e",
-                                                   "GITHUB_TOKEN":  "\u003cYOUR_GITHUB_TOKEN\u003e"
-                                               },
-                                       "disabled":  false
-                                   },
-                       "absentmotion":  {
-                                            "command":  "node",
-                                            "args":  [
-                                                         "%USERPROFILE%\\absentmotion-mcp\\dist\\index.js"
-                                                     ],
-                                            "disabled":  false
-                                        },
-                       "yubx":  {
-                                    "url":  "http://127.0.0.1:16384/mcp",
-                                    "disabled":  false
-                                }
-                   }
+{
+  "mcpServers": {
+    "bugbounty": {
+      "command": "%USERPROFILE%\\BugBountyMCP\\bb_venv\\Scripts\\python.exe",
+      "args": [
+        "%USERPROFILE%\\BugBountyMCP\\bug_bounty_mcp.py"
+      ],
+      "disabled": false,
+      "env": {
+        "PYTHONPATH": "%USERPROFILE%\\BugBountyMCP",
+        "PYTHONUNBUFFERED": "1",
+        "VIRUSTOTAL_API_KEY": "<YOUR_VIRUSTOTAL_API_KEY>",
+        "SHODAN_API_KEY": "<YOUR_SHODAN_API_KEY>"
+      }
+    },
+    "camofox": {
+      "command": "node",
+      "args": [
+        "%USERPROFILE%\\camofox-mcp\\dist\\index.js"
+      ],
+      "env": {
+        "CAMOFOX_URL": "http://127.0.0.1:9377"
+      },
+      "disabled": false
+    },
+    "cybermes": {
+      "command": "node",
+      "args": [
+        "%USERPROFILE%\\Cybermes\\npm\\bin\\cybermes-mcp.js"
+      ],
+      "disabled": false
+    },
+    "cve-mcp": {
+      "command": "%USERPROFILE%\\cve-mcp-server\\venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "cve_mcp.server"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "ABUSEIPDB_KEY": "<YOUR_ABUSEIPDB_KEY>",
+        "VIRUSTOTAL_KEY": "<YOUR_VIRUSTOTAL_KEY>",
+        "SHODAN_KEY": "<YOUR_SHODAN_KEY>",
+        "NVD_API_KEY": "<YOUR_NVD_API_KEY>",
+        "GITHUB_TOKEN": "<YOUR_GITHUB_TOKEN>"
+      },
+      "disabled": false
+    },
+    "absentmotion": {
+      "command": "node",
+      "args": [
+        "%USERPROFILE%\\absentmotion-mcp\\dist\\index.js"
+      ],
+      "disabled": false
+    }
+  }
 }

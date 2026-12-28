@@ -1,4 +1,4 @@
-﻿diff --git a/modules/recon/smart_recon.py b/modules/recon/smart_recon.py
+diff --git a/modules/recon/smart_recon.py b/modules/recon/smart_recon.py
 index 8aae7bb..3f20f6b 100644
 --- a/modules/recon/smart_recon.py
 +++ b/modules/recon/smart_recon.py

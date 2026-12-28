@@ -1,4 +1,4 @@
-﻿diff --git a/waffen/cli.py b/waffen/cli.py
+diff --git a/waffen/cli.py b/waffen/cli.py
 index 699f75d..9df9429 100644
 --- a/waffen/cli.py
 +++ b/waffen/cli.py
